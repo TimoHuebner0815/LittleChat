@@ -1,4 +1,4 @@
 {
- "payload": "{\"app\":\"LittleChat\",\"version\":\"2026.11.28-7ab30ba\",\"seq\":1795863438,\"commit\":\"7ab30bafe2aa09fc7614977a63e25dcc49e98e5a\",\"file\":\"releases/littlechat-2026.11.28-7ab30ba.zip\",\"size\":2054371,\"sha256\":\"084cc559f3b96081de7994e985b617df136f1b2962f00c17e76f00968d33dde4\",\"published\":\"2026-11-28T14:00:25.160Z\"}",
- "signature": "0W5vUOrDtbZ+aEEwzywWeWVfnh9aw8r48Z6YXvgQ7WTkoMMHMpF+nKIP/TQ4qPB++w/AvqFT+FJetZvrvtNrBQ=="
+ "payload": "{\"app\":\"LittleChat\",\"version\":\"2026.11.30-10ba0e2\",\"seq\":1796044019,\"commit\":\"10ba0e277d8156fda8f6777df63c226fbc173323\",\"file\":\"releases/littlechat-2026.11.30-10ba0e2.zip\",\"size\":2062384,\"sha256\":\"af8d0fbdce9c6446dee8d6fdce312cbd504667b3fb541ca907438cd388584705\",\"published\":\"2026-11-30T16:20:23.764Z\"}",
+ "signature": "J0VLwUHtUF30WOnCTPNFwF0X30pIQvuvfEVwAoazH7V/4r7rQi/dv3uPXacn1v/4hzfCsQuKgbhWTZvsOLyJAA=="
 }

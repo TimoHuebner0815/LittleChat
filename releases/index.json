@@ -1,5 +1,12 @@
 [
  {
+  "version": "2026.11.30-0b97ae8",
+  "seq": 1796078069,
+  "commit": "0b97ae8d2100e89ec00a4914a5dd6cf90949822b",
+  "file": "releases/littlechat-2026.11.30-0b97ae8.zip",
+  "sha256": "57498466abb9637d076515c113c440bc48ddf4087abd8b148e0c10f228a30f6e"
+ },
+ {
   "version": "2026.11.30-10ba0e2",
   "seq": 1796044019,
   "commit": "10ba0e277d8156fda8f6777df63c226fbc173323",
@@ -26,12 +33,5 @@
   "commit": "ceadd567d7a12a9fd9a57efa04f9784747f0fdc6",
   "file": "releases/littlechat-2026.11.27-ceadd56.zip",
   "sha256": "fcbf1c760f5624e456e4021b73dd54e85e9e35190ae3abe4277088a02d0a4a4b"
- },
- {
-  "version": "2026.11.27-0a126fb",
-  "seq": 1795809141,
-  "commit": "0a126fbe8bbc6cd025eceae8b659e05b1c6bca8d",
-  "file": "releases/littlechat-2026.11.27-0a126fb.zip",
-  "sha256": "48d4b59e19fa993e06b9fe668bfea9d002227fa12cbb63fee9996609be84cc80"
  }
 ]
